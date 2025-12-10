@@ -127,7 +127,6 @@ public class Main {
         System.out.println("======================================================================");
         System.out.println("         COMPILADOR FRONT-END MINIJS");
         System.out.println("         Analise Lexica (JFlex) + Sintatica (LL(1) Puro)");
-        System.out.println("         Compiladores - CESUPA");
         System.out.println("======================================================================");
     }
     
